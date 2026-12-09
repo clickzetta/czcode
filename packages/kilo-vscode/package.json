@@ -1380,7 +1380,7 @@
     "@vscode/codicons": "^0.0.44",
     "chromium-bidi": "0.8.0",
     "playwright-core": "1.57.0",
-    "ws": "8.21.0",
+    "ws": "8.23.0",
     "@lottiefiles/dotlottie-web": "0.63.0"
   },
   "peerDependencies": {}
