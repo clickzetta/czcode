@@ -184,7 +184,7 @@
     "zod-to-json-schema": "3.24.5",
     "jschardet": "3.1.4",
     "stream-chat": "9.38.0",
-    "mammoth": "1.12.0",
+    "mammoth": "1.12.3",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
     "@kilocode/plugin-atomic-chat": "workspace:*",
     "@opencode-ai/ui": "workspace:*",
